@@ -1,0 +1,23 @@
+auth-payroll-module/
+├── config/
+│   ├── database.php
+│   └── constants.php
+├── includes/
+│   ├── auth.php
+│   ├── database.php
+│   ├── security.php
+│   └── functions.php
+├── admin/
+│   ├── dashboard.php
+│   ├── users.php
+│   └── payroll.php
+├── employee/
+│   ├── dashboard.php
+│   └── profile.php
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── vendor/
+├── sql/
+│   └── migrations.sql
+└── index.php
